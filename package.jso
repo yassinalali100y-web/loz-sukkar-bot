@@ -1,0 +1,20 @@
+{
+  "name": "loz-sukkar-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LOZ & SUKKAR WhatsApp AI Customer Service",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.21",
+    "@google/genai": "^2.0.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
